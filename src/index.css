@@ -1,0 +1,11 @@
+.nav {
+    display: flex;
+    background-color: blue;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.nav2 {
+    gap: 20px;
+    display: flex;
+}
